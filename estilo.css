@@ -78,7 +78,7 @@ h1 .n3 i{animation-delay:.45s}
 h1 .n1{font-stretch:125%;letter-spacing:-.05em;font-size:min(13.5vw,30vh);top:74px}
 header .piso{height:21%}
 h1 .n2,h1 .n3{font-stretch:125%;letter-spacing:-.05em;font-size:min(13.5vw,26vh);top:calc(74px + min(12.6vw,28vh))}
-#giro{height:min(78svh,66vw);bottom:5%}
+#giro{height:min(74svh,51vw);bottom:5%}
 .pres{max-width:340px;right:auto;bottom:36px;font-size:18px}
 .tarj{display:block;position:absolute;right:var(--lado);bottom:36px;width:min(24vw,290px);z-index:2;text-decoration:none;color:#fff}
 .tarj .mm{aspect-ratio:16/9}
