@@ -1,8 +1,8 @@
 {
 const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)],quieto=document.documentElement.classList.contains('quieto'),lim=(x,a=0,b=1)=>Math.min(b,Math.max(a,x));
-const P=window.PIEZAS,SEC={modelado:['Modelado','3D'],animacion3d:['Animación','3D'],animacion2d:['Animación','2D'],ilustracion:['Ilustración','2D'],plasticas:['Artes','plásticas']};
+const P=window.PIEZAS,SEC={modelado:['Modelado','3D'],animacion3d:['Animación','3D'],animacion2d:['Animación','2D'],ilustracion:['Ilustración','2D'],plasticas:['Artes','plásticas'],videojuegos:['Videojuegos']};
 const foto=p=>p.i||(p.g?p.g[0]:p.v+'.jpg'),esc=t=>String(t).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
-const cuenta=(s,b)=>{const n=P.filter(p=>p.s===s&&(!b||p.sub===b)).length;return n+(n===1?' pieza':' piezas')};
+const cuenta=(s,b)=>{const n=P.filter(p=>p.s===s&&(!b||p.sub===b)).length;return n+(s==='videojuegos'?n===1?' juego':' juegos':n===1?' pieza':' piezas')};
 const bucle=(v,a)=>`<video muted loop playsinline preload="none" poster="${v}.jpg" data-src="${v}.mp4" aria-label="${a}"></video>`;
 
 /* ---------- piezas en su seccion ---------- */
@@ -86,7 +86,7 @@ const cierra=()=>{menu.classList.remove('on');menu.inert=true;$('#abre').setAttr
 $('#abre').onclick=()=>{if(menu.classList.contains('on')){cierra();return}menu.classList.add('on');menu.inert=false;$('#abre').setAttribute('aria-expanded','true');$('#abre').setAttribute('aria-label','Cerrar menú');document.body.style.overflow='hidden';
  let act='modelado';for(const s of Object.keys(SEC))if($('#'+s).getBoundingClientRect().top<innerHeight*.5)act=s;$$('#menu .gr a').forEach(a=>a.setAttribute('aria-current',a.dataset.s===act&&$('#modelado').getBoundingClientRect().top<innerHeight*.5));fotos(act);tono();$('#menu .gr a').focus({preventScroll:true})};
 addEventListener('keydown',e=>{if(e.key==='Escape'&&menu.classList.contains('on')){cierra();$('#abre').focus()}});
-const fotos=s=>{const L=P.filter(p=>p.s===s).map(foto),X=s==='plasticas'?['img/b5.jpg','img/b4.jpg','img/bootlem.webp','img/b3.jpg']:L;$$('#menu .fotos img').forEach((e,i)=>{e.src=X[i%X.length]})};
+const fotos=s=>{const L=P.filter(p=>p.s===s).map(foto),X=s==='plasticas'?['img/b5.jpg','img/b4.jpg','img/bootlem.webp','img/b3.jpg']:s==='videojuegos'?['img/v0.jpg','img/v2.jpg','img/v1.jpg','img/v3.jpg']:L;$$('#menu .fotos img').forEach((e,i)=>{e.src=X[i%X.length]})};
 $$('#menu .gr a').forEach(a=>{a.addEventListener('pointerenter',()=>fotos(a.dataset.s));a.addEventListener('focus',()=>fotos(a.dataset.s))});
 document.addEventListener('click',e=>{const a=e.target.closest('a[href^="#"]');if(!a)return;e.preventDefault();const h=a.getAttribute('href');trama(()=>{if(menu.classList.contains('on'))cierra();if(location.hash!==h)try{history.pushState(null,'',h)}catch{}llega(h)})});
 addEventListener('popstate',()=>llega(location.hash&&$(location.hash)?location.hash:'#inicio'));

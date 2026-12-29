@@ -52,7 +52,7 @@ button{font:inherit;color:inherit;cursor:pointer}
 #menu .ch{display:flex;flex-wrap:wrap;gap:4px 24px;margin-top:22px;font-weight:700}
 #menu .ch a{min-height:44px;display:inline-flex;align-items:center}
 @media(hover:hover){#menu .gr a:hover{font-stretch:80%;color:var(--oro)}}
-@media(min-width:860px){#menu{grid-template-columns:minmax(0,5fr) minmax(0,6fr)}#menu .gr a{font-size:min(5.6vw,10.5vh,92px)}#menu .fotos{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;max-width:520px}}
+@media(min-width:860px){#menu{grid-template-columns:minmax(0,5fr) minmax(0,6fr)}#menu .gr a{font-size:min(5.6vw,9.4vh,92px)}#menu .fotos{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;max-width:520px}}
 
 /* portada: nombre arriba, figura debajo, nada se encima */
 header{--f:min(24.6vw,16svh);--y:78px;position:relative;height:100svh;min-height:680px;max-height:1150px;background:linear-gradient(160deg,#a32633,#7a1f2c 45%,#5a1a35);overflow:clip}
@@ -117,7 +117,7 @@ h1 .n1{font-stretch:125%;letter-spacing:-.05em;right:.05em}
 .et{position:relative;text-transform:uppercase;line-height:1;font-stretch:62%;letter-spacing:-.012em;font-size:clamp(48px,11vw,158px)}
 .et span{display:block;width:fit-content;max-width:100%;overflow:hidden;background:var(--k);color:var(--f)}
 .et i{display:block;font-style:normal;padding:.15em .13em .03em;line-height:.88;white-space:nowrap}
-.c1{--k:var(--rojo);--f:var(--rosa)}.c2{--k:var(--rosa);--f:#4d1038}.c3{--k:#4d1038;--f:var(--rosa)}.c4{--k:var(--oro);--f:var(--tinta)}.c5{--k:var(--hueso);--f:var(--guinda)}
+.c1{--k:var(--rojo);--f:var(--rosa)}.c2{--k:var(--rosa);--f:#4d1038}.c3{--k:#4d1038;--f:var(--rosa)}.c4{--k:var(--oro);--f:var(--tinta)}.c5{--k:var(--hueso);--f:var(--guinda)}.c6{--k:var(--rosa);--f:var(--tinta)}
 .cap .cu{position:relative;width:fit-content;margin-top:12px;background:var(--k);color:var(--f);font-weight:800;font-size:clamp(15px,1.5vw,19px);padding:.3em .7em}
 .et.pe span{clip-path:inset(0 100% 0 0)}.et.pe i{transform:translateY(105%)}
 .et.va span{clip-path:inset(0);transition:clip-path .6s var(--sal)}.et.va i{transform:none;transition:transform .7s var(--sal) .18s}
@@ -164,8 +164,10 @@ h1 .n1{font-stretch:125%;letter-spacing:-.05em;right:.05em}
 .ir{border:0;background:none;padding:12px 0;margin:-6px 0;font-weight:700;text-decoration:underline;text-underline-offset:4px}
 
 /* otros, sobre mi, contacto */
-#otros .dos img{height:auto;border-radius:14px}
-#otros .g{margin-top:clamp(24px,3vw,40px)}#otros .g .mm{aspect-ratio:21/9}
+#videojuegos .g{margin-top:clamp(24px,3vw,40px)}#videojuegos figure .mm{aspect-ratio:21/9}
+#videojuegos .obra{color:var(--oro)}
+@media(max-width:859px){#videojuegos figure:last-child{grid-column:1/-1}}
+.sub+.lista{margin-top:0}
 .lista{list-style:none;margin:clamp(36px,4.5vw,60px) 0 0;padding:0;border-top:3px solid}
 .lista li{display:grid;gap:4px 32px;padding:18px 0;border-bottom:3px solid}
 .lista h3{font-size:clamp(28px,3.2vw,42px);text-transform:uppercase}

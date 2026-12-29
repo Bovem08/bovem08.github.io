@@ -5,7 +5,7 @@
    2. Copia una linea de abajo, cambia los datos y listo:
       la pieza aparece sola en su seccion, en el contador y en el visor.
 
-   s    seccion: modelado | animacion3d | animacion2d | ilustracion | plasticas
+   s    seccion: modelado | animacion3d | animacion2d | ilustracion | plasticas | videojuegos
    sub  subseccion: props o escenarios (en modelado) | dibujo o motion (en animacion2d)
    t    titulo
    d    descripcion o creditos
@@ -88,9 +88,11 @@ window.PIEZAS=[
 {s:'ilustracion',t:'Michigan',d:'Ilustración digital',i:'img/michigan.jpg'},
 {s:'ilustracion',t:'Obi-Wan',d:'Ilustración digital',i:'img/obi.jpg'},
 {s:'ilustracion',t:'Jim',d:'Ilustración digital',i:'img/jim.jpg'},
-{s:'ilustracion',t:'Calavera',d:'Ilustración digital',i:'img/calavera.jpg'},
 
 /* ---------- ARTES PLASTICAS ---------- (Bamorcito y Bootlem tienen su propio bloque) */
 {s:'plasticas',t:'Bamorcito',d:'Art toy sobre la figura Barroquito: plastilina epóxica, aerosol y acrílico a mano. Design Week Puebla 2026',i:'img/b5.jpg',r:76.6,propio:1},
 {s:'plasticas',t:'Bootlem',d:'Art toy original, modelado, esculpido y pintado a mano',i:'img/bootlem.webp',r:80.6,propio:1},
+
+/* ---------- VIDEOJUEGOS ---------- (Varado tiene su propio bloque) */
+{s:'videojuegos',t:'Varado',d:'Videojuego de aventura espacial en 3D para practicar el ahorro. Proyecto de UX/UI en equipo con Rodrigo Ramos y Víctor Cahuantzi',i:'img/v0.jpg',propio:1},
 ];
