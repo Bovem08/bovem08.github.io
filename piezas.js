@@ -1,0 +1,72 @@
+/* ============================================================
+   PIEZAS DEL PORTAFOLIO
+   Para agregar algo nuevo:
+   1. Sube el archivo a la carpeta img (imagenes) o clip (videos cortos).
+   2. Copia una linea de abajo, cambia los datos y listo:
+      la pieza aparece sola en su seccion, en el contador y en el visor.
+
+   s    seccion: modelado | animacion3d | animacion2d | ilustracion | plasticas
+   sub  subseccion: escenarios (en modelado) | dibujo o motion (en animacion2d)
+   t    titulo
+   d    descripcion o creditos
+   i    imagen, ruta completa:  'img/archivo.jpg'
+   v    video en bucle, sin extension:  'clip/tyler'  (usa clip/tyler.mp4 y clip/tyler.jpg de portada)
+   g    varias vistas para girar:  ['img/a.jpg','img/b.jpg']
+   r    segundo del demo reel donde sale (opcional)
+   ============================================================ */
+window.PIEZAS=[
+/* ---------- MODELADO 3D ---------- */
+{s:'modelado',t:'Bootlem en 3D',d:'Modelo de personaje original. Arrástralo para ver sus cuatro lados',g:['img/boot0.jpg','img/boot1.jpg','img/boot2.jpg','img/boot3.jpg'],r:80.6},
+{s:'modelado',t:'Busto de Link',d:'Modelado. Fan art',v:'clip/bustoa',r:52},
+{s:'modelado',t:'Busto de Tyler',d:'Modelado y render. Fan art',v:'clip/bustob',r:52},
+{s:'modelado',t:'Cabeza muscular',d:'Render. El modelo es de terceros',v:'clip/bustoc',r:52},
+{s:'modelado',sub:'escenarios',t:'Summer Kamp',d:'Set y animación completos para DI + TV',i:'img/kamp.jpg'},
+{s:'modelado',sub:'escenarios',t:'Project Zomboid',d:'Set virtual y zombis animados para DI + TV',i:'img/zomboid.jpg'},
+{s:'modelado',sub:'escenarios',t:'El príncipe de Egipto',d:'Set virtual para la sección Radiografía de DI + TV',i:'img/egipto.jpg'},
+{s:'modelado',sub:'escenarios',t:'South of Midnight',d:'Set virtual, pez y animación para DI + TV',i:'img/midnight.jpg'},
+{s:'modelado',sub:'escenarios',t:'Halo',d:'Set virtual para DI + TV',i:'img/halo.jpg'},
+{s:'modelado',sub:'escenarios',t:'Coyote vs. Acme',d:'Set virtual para DI + TV. El personaje es un modelo de terceros',i:'img/coyote.jpg'},
+{s:'modelado',sub:'escenarios',t:'La ladrona de libros',d:'Set virtual para DI + TV',i:'img/ladrona.jpg'},
+{s:'modelado',sub:'escenarios',t:'Rayman Legends',d:'Parte de la naturaleza del set y dragón animado para DI + TV',i:'img/rayman.jpg'},
+{s:'modelado',sub:'escenarios',t:'Meccha Chameleon',d:'Set virtual para DI + TV',i:'img/meccha.jpg'},
+{s:'modelado',sub:'escenarios',t:'Doom: The Dark Ages',d:'Set virtual para DI + TV',i:'img/doom.jpg'},
+
+/* ---------- ANIMACION 3D ---------- (la primera sale en grande) */
+{s:'animacion3d',t:'Tyler',d:'Personaje, animación 3D y post. Los assets de la calle son descargados',v:'clip/tyler',r:37},
+{s:'animacion3d',t:'Lola Bunny',d:'Set virtual y animación 3D para DI + TV. Modelo de terceros',v:'clip/lola',r:41},
+{s:'animacion3d',t:'Coyote y Correcaminos',d:'Animación de personaje 3D. Modelos de terceros',v:'clip/coyote',r:48},
+{s:'animacion3d',t:'Torneo de Naciones',d:'Set virtual y personaje 3D para DI + TV',v:'clip/torneo',r:46},
+{s:'animacion3d',t:'El Diablo está en los detalles',d:'Dirección, edición y VFX. Cortometraje de IBERO TV que mezcla 3D y acción real',v:'clip/diablo',r:9},
+{s:'animacion3d',t:'Huevo Cartoon',d:'Tlacuaches bailarines para DI + TV: modelado, rig, pesos y animación',i:'img/huevo.jpg'},
+{s:'animacion3d',t:'Goofy y Baymax',d:'Personajes animados para un set de DI + TV',i:'img/goofy.jpg'},
+{s:'animacion3d',t:'El ángel exterminador',d:'Oveja animada para un set de DI + TV',i:'img/oveja.jpg'},
+
+/* ---------- ANIMACION 2D ---------- */
+{s:'animacion2d',sub:'dibujo',t:'Buffet',d:'Animación 2D de personaje',v:'clip/buffet',r:59},
+{s:'animacion2d',sub:'dibujo',t:'El Piso',d:'Animación 2D',v:'clip/piso',r:57},
+{s:'animacion2d',sub:'dibujo',t:'Ratón',d:'Animación 2D',v:'clip/raton',r:63},
+{s:'animacion2d',sub:'dibujo',t:'Cuphead',d:'Pixel art y animación. Fan art',v:'clip/cuphead',r:65},
+{s:'animacion2d',sub:'dibujo',t:'Papá, no soy de plastilina',d:'Dirección, animación y edición. Stop motion con Elisa Alonso y Ricardo Ramírez',v:'clip/papa',r:68},
+{s:'animacion2d',sub:'motion',t:'Alianza de Maestros',d:'Motion graphics y edición del video institucional',v:'clip/alianza',r:19},
+{s:'animacion2d',sub:'motion',t:'Neblux',d:'Producción, edición y logo. IBERO Puebla',v:'clip/neblux',r:25},
+{s:'animacion2d',sub:'motion',t:'Vox pop',d:'Producción, edición y motion. IBERO Puebla',v:'clip/vox',r:31},
+{s:'animacion2d',sub:'motion',t:'Jornadas de Deportes',d:'Gráficos animados de cada jornada para el set de Deportes de DI + TV',i:'img/deportes.jpg'},
+
+/* ---------- ILUSTRACION 2D ---------- */
+{s:'ilustracion',t:'Simio Punk',d:'Clip Studio Paint',i:'img/simio.jpg',r:71.6},
+{s:'ilustracion',t:'Blue Demon',d:'Clip Studio Paint',i:'img/demon.jpg',r:71.6},
+{s:'ilustracion',t:'Me lleva el corto',d:'Ilustración digital',i:'img/lleva.jpg'},
+{s:'ilustracion',t:'Mictlán',d:'Clip Studio Paint',i:'img/mictlan.jpg',r:71.6},
+{s:'ilustracion',t:'Autorretrato',d:'Clip Studio Paint',i:'img/auto2.jpg',r:71.6},
+{s:'ilustracion',t:'Sunset Punk Genesis',d:'Ilustración digital',i:'img/sunset.jpg'},
+{s:'ilustracion',t:'El Oso',d:'MediBang Paint',i:'img/oso.jpg'},
+{s:'ilustracion',t:'Luchador Astronauta',d:'MediBang Paint',i:'img/astro.jpg'},
+{s:'ilustracion',t:'Retrato',d:'Ilustración digital',i:'img/retrato.jpg'},
+{s:'ilustracion',t:'Banana Cowboy',d:'Clip Studio Paint',i:'img/banana.jpg'},
+{s:'ilustracion',t:'El Santo y Blue Demon',d:'MediBang Paint',i:'img/santo.jpg'},
+{s:'ilustracion',t:'Brócoli',d:'Clip Studio Paint',i:'img/brocoli.jpg'},
+
+/* ---------- ARTES PLASTICAS ---------- (Bamorcito y Bootlem tienen su propio bloque) */
+{s:'plasticas',t:'Bamorcito',d:'Art toy sobre la figura Barroquito: plastilina epóxica, aerosol y acrílico a mano. Design Week Puebla 2026',i:'img/b5.jpg',r:76.6,propio:1},
+{s:'plasticas',t:'Bootlem',d:'Art toy original, modelado, esculpido y pintado a mano',i:'img/bootlem.webp',r:80.6,propio:1},
+];
