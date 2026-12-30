@@ -1,5 +1,5 @@
 # Portafolio de Fernando del Río
 
-Sitio: https://bovem08.github.io
+El sitio se mudó a https://bovemtrahit.github.io
 
-Para subir una pieza nueva, agrega su archivo a `img` o `clip` y una línea en `piezas.js`. Ahí mismo están las instrucciones y la lista de secciones: modelado, animacion3d, animacion2d (dibujo o motion), ilustracion, plasticas y videojuegos.
+Esta dirección solo manda a la nueva. Las piezas se suben en https://github.com/bovemtrahit/bovemtrahit.github.io
